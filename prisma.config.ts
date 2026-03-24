@@ -2,6 +2,11 @@
 // npm install --save-dev prisma dotenv
 import "dotenv/config";
 import { defineConfig } from "prisma/config";
+import * as dotenv from "dotenv";
+
+dotenv.config({
+  path: ".env.development.local",
+});
 
 export default defineConfig({
   schema: "prisma/schema.prisma",

@@ -12,6 +12,7 @@ export class RedisService extends Redis implements OnModuleInit, OnModuleDestroy
       password: configService.get("redis.password", { infer: true }),
       host: configService.get("redis.host", { infer: true }),
       port: configService.get("redis.port", { infer: true }),
+      db: parseInt(configService.get("redis.db", {infer: true}) ?? "0"),
       maxRetriesPerRequest: 5,
       enableOfflineQueue: true,
     });

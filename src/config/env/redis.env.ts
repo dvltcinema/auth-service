@@ -12,5 +12,6 @@ export const redisEvn = registerAs<RedisConfig>("redis", () => {
     password: process.env.REDIS_PASSWORD ?? "",
     host: process.env.DATABREDIS ?? "localhost",
     port: parseInt(process.env.REDIS_PORT ?? ""),
+    db: parseInt(process.env.REDIS_DB ?? "0"),
   }
 })

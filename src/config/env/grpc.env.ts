@@ -10,5 +10,8 @@ export const grpcEvn = registerAs<GrpcConfig>("grpc", () => {
   return {
     host: process.env.GRPC_HOST ?? "localhost",
     port: parseInt(process.env.GRPC_PORT ?? ""),
+    clients: {
+      users: process.env.USERS_GRPC_URL ?? ""
+    }
   }
 })
